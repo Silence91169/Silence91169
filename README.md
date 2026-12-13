@@ -1,101 +1,34 @@
-# Hi there! 👋 I'm Shitanshu Kumar Singh
+# Shitanshu Kumar Singh
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Frontend+%26+Full-Stack+Developer;Competitive+Programmer;1700%2B+LeetCode+Rating;1100%2B+Codeforces+Rating;React+%7C+Node.js+%7C+MongoDB;Exploring+AI+%26+Machine+Learning" alt="Typing SVG" />
-</div>
+Student engineer building tested software across quantitative finance, machine learning, and full-stack systems. I am preparing for 2027 software, quant, and ML engineering internships.
 
----
+[LinkedIn](https://www.linkedin.com/in/shitanshu-singh-061272323/) · [LeetCode](https://leetcode.com/u/Silence1109/) · [Codeforces](https://codeforces.com/profile/Silence49) · [Email](mailto:shitanshu.singh2024@nst.rishihood.edu.in)
 
-## 🚀 About Me
+## Selected engineering work
 
-Frontend & Full-Stack Developer skilled in building responsive, animated, and real-time web applications.  
-Strong problem-solving foundation backed by competitive programming experience.
+| Project | Scope | Verified engineering evidence |
+| --- | --- | --- |
+| [TradeLab](https://github.com/Silence91169/TradeLab) | Original · Quant/SWE | FastAPI + React research platform covering backtests, walk-forward validation, costs, paper trading, and broker integration. **1,380 automated tests** passed locally and in CI; runtime dependency audits are clean. [Hardening review](https://github.com/Silence91169/TradeLab/pull/1) |
+| [Order Book Imbalance Study](https://github.com/Silence91169/order-book-imbalance-study) | Original · Quant research | Crypto market-microstructure data collection and deterministic replay. Deadline and required-task failure handling are regression-tested; **61 tests** and dependency audit pass. [Hardening review](https://github.com/Silence91169/order-book-imbalance-study/pull/1) |
+| [Pneumonia Screening](https://github.com/Silence91169/pneumonia-screening-ml-dl) | Group · ML research | SVM and ResNet chest X-ray research app with checksum-verified model loading and defensive upload handling. **68 tests**, Streamlit smoke test, and runtime audit pass. Historical metric provenance is explicitly disclosed. [Hardening review](https://github.com/Silence91169/pneumonia-screening-ml-dl/pull/8) |
+| [MediVault](https://github.com/Silence91169/MediVault) | Group · Full stack | React, Express, PostgreSQL, and browser-tested medical-record workflow. **56 unit, API, and browser checks** pass; production dependency audits are clean. [Hardening review](https://github.com/Silence91169/MediVault/pull/11) |
+| [Private Network Service](https://github.com/Silence91169/CN_Private-Service_Project) | Group · Systems | Four-machine lab using DNS, nginx TLS proxying, backend failover, and scoped PF rules. Malformed-host crash handling and cross-platform diagnostics are covered by CI. [Hardening review](https://github.com/Silence91169/CN_Private-Service_Project/pull/2) |
+| [GeoVal](https://github.com/Silence91169/GeoVal) | Group · ML product | Streamlit property-estimation app with artifact checksums, schema validation, compatible pinned runtime, and safe optional LLM explanations. **11 tests** and runtime audit pass. Historical metrics remain clearly labeled. [Hardening review](https://github.com/Silence91169/GeoVal/pull/11) |
 
-💡 Currently exploring **Artificial Intelligence & Machine Learning** to build intelligent, data-driven applications alongside modern web technologies.
+Group projects are labeled above, and their contributor history and attribution are preserved.
 
----
+## Skills demonstrated in repositories
 
-## 🛠️ Technologies & Tools
+- **Languages:** Python, JavaScript, TypeScript, SQL, Bash
+- **Backend and data:** FastAPI, Express, PostgreSQL, pandas, NumPy, scikit-learn
+- **Frontend:** React, Vite, Streamlit, Plotly
+- **Quality and delivery:** pytest, Jest, Playwright, GitHub Actions, dependency auditing, Docker
+- **Systems:** nginx, DNS, TLS, network failover, defensive input handling
 
-<div align="center">
+## Current focus
 
-### Frontend Development
-<img src="https://skillicons.dev/icons?i=react,html,css,js,tailwind,bootstrap" />
+- Producing reproducible quantitative research with honest assumptions and benchmarks
+- Building secure, testable ML inference paths with explicit artifact provenance
+- Converting strong prototypes into deployable systems with automated verification
 
-### Backend Development
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgresql,firebase" />
-
-### Tools & Others
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" />
-
-</div>
-
----
-
-## 🏆 Competitive Programming
-
-Actively participating in competitive programming contests with consistent performance and steady rating growth.
-
-<div align="center">
-
-| Platform | Profile | Rating |
-|--------|--------|--------|
-| 🟡 **LeetCode** | [Silence1109](https://leetcode.com/u/Silence1109/) | 1700+ |
-| 🔵 **Codeforces** | [Silence49](https://codeforces.com/profile/Silence49) | 1100+ |
-
-</div>
-
----
-
-## 🔥 LeetCode Stats
-
-<div align="center">
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Silence1109?theme=dark&font=Sura&ext=activity)](https://leetcode.com/u/Silence1109/)
-
-</div>
-
----
-
-## ⚔️ Codeforces Stats
-
-<div align="center">
-
-<img src="https://codeforces-readme-stats.vercel.app/api/card?username=Silence49&theme=dark" />
-
-</div>
-
----
-
----
-
-## 🌱 Currently Learning
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch" />
-</div>
-
-- Machine Learning Fundamentals  
-- Data Analysis & Model Building  
-- AI-powered Web Applications  
-
----
-
-## 🔗 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shitanshu-singh-061272323/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Silence91169)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Silence1109/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Silence49)
-
-📧 **Email:** shitanshu.singh2024@nst.rishihood.edu.in  
-
-</div>
-
----
-
-<div align="center">
-  ⭐️ From <a href="https://github.com/Silence91169">Shitanshu Kumar Singh</a>
-</div>
+Competitive programming profiles are linked above; current ratings are kept on the official platforms rather than copied here as stale snapshots.

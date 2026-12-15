@@ -1,34 +1,63 @@
-# Shitanshu Kumar Singh
+<h1 align="center">Hi, I'm Shitanshu 👋</h1>
 
-Student engineer building tested software across quantitative finance, machine learning, and full-stack systems. I am preparing for 2027 software, quant, and ML engineering internships.
+<p align="center">
+  <b>CS undergrad building tested ML, quantitative-research, and full-stack systems.</b><br>
+  Looking for 2027 Software Engineering, ML Engineering, and Quant Developer internships.
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/shitanshu-singh-061272323/) · [LeetCode](https://leetcode.com/u/Silence1109/) · [Codeforces](https://codeforces.com/profile/Silence49) · [Email](mailto:shitanshu.singh2024@nst.rishihood.edu.in)
+<p align="center">
+  <a href="https://portfolio91169.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/shitanshu-singh-061272323/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://leetcode.com/u/Silence1109/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"></a>
+  <a href="https://codeforces.com/profile/Silence49"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"></a>
+  <a href="mailto:shitanshu.singh2024@nst.rishihood.edu.in"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-## Selected engineering work
+---
 
-| Project | Scope | Verified engineering evidence |
-| --- | --- | --- |
-| [TradeLab](https://github.com/Silence91169/TradeLab) | Original · Quant/SWE | FastAPI + React research platform covering backtests, walk-forward validation, costs, paper trading, and broker integration. **1,380 automated tests** passed locally and in CI; runtime dependency audits are clean. [Hardening review](https://github.com/Silence91169/TradeLab/pull/1) |
-| [Order Book Imbalance Study](https://github.com/Silence91169/order-book-imbalance-study) | Original · Quant research | Crypto market-microstructure data collection and deterministic replay. Deadline and required-task failure handling are regression-tested; **61 tests** and dependency audit pass. [Hardening review](https://github.com/Silence91169/order-book-imbalance-study/pull/1) |
-| [Pneumonia Screening](https://github.com/Silence91169/pneumonia-screening-ml-dl) | Group · ML research | SVM and ResNet chest X-ray research app with checksum-verified model loading and defensive upload handling. **68 tests**, Streamlit smoke test, and runtime audit pass. Historical metric provenance is explicitly disclosed. [Hardening review](https://github.com/Silence91169/pneumonia-screening-ml-dl/pull/8) |
-| [MediVault](https://github.com/Silence91169/MediVault) | Group · Full stack | React, Express, PostgreSQL, and browser-tested medical-record workflow. **56 unit, API, and browser checks** pass; production dependency audits are clean. [Hardening review](https://github.com/Silence91169/MediVault/pull/11) |
-| [Private Network Service](https://github.com/Silence91169/CN_Private-Service_Project) | Group · Systems | Four-machine lab using DNS, nginx TLS proxying, backend failover, and scoped PF rules. Malformed-host crash handling and cross-platform diagnostics are covered by CI. [Hardening review](https://github.com/Silence91169/CN_Private-Service_Project/pull/2) |
-| [GeoVal](https://github.com/Silence91169/GeoVal) | Group · ML product | Streamlit property-estimation app with artifact checksums, schema validation, compatible pinned runtime, and safe optional LLM explanations. **11 tests** and runtime audit pass. Historical metrics remain clearly labeled. [Hardening review](https://github.com/Silence91169/GeoVal/pull/11) |
+### What I build
 
-Group projects are labeled above, and their contributor history and attribution are preserved.
+- **Machine learning that ships:** models wrapped in tested inference paths, with checksum-verified artifacts, honest metric provenance, and explainability (Grad-CAM).
+- **Quant research tooling:** backtesting with realistic costs, walk-forward validation, and market-microstructure data pipelines.
+- **Secure full-stack apps:** row-level security, server-side validation, auth, and CI on every project.
 
-## Skills demonstrated in repositories
+### Featured projects
 
-- **Languages:** Python, JavaScript, TypeScript, SQL, Bash
-- **Backend and data:** FastAPI, Express, PostgreSQL, pandas, NumPy, scikit-learn
-- **Frontend:** React, Vite, Streamlit, Plotly
-- **Quality and delivery:** pytest, Jest, Playwright, GitHub Actions, dependency auditing, Docker
-- **Systems:** nginx, DNS, TLS, network failover, defensive input handling
+#### 🧠 AI / ML
 
-## Current focus
+| Project | What it is | Stack | Evidence |
+| --- | --- | --- | --- |
+| [**Pneumonia Screening**](https://github.com/Silence91169/pneumonia-screening-ml-dl) | HOG-SVM vs transfer-learned ResNet18 for chest X-ray screening, with Grad-CAM and a Streamlit app | PyTorch, scikit-learn, Streamlit | 68 tests, CI · group project |
+| [**GeoVal**](https://github.com/Silence91169/GeoVal) | Property-price estimation app with schema validation, artifact checksums, and optional LLM explanations | scikit-learn, Streamlit | 11 tests, CI · group project |
 
-- Producing reproducible quantitative research with honest assumptions and benchmarks
-- Building secure, testable ML inference paths with explicit artifact provenance
-- Converting strong prototypes into deployable systems with automated verification
+#### 📈 Quant research
 
-Competitive programming profiles are linked above; current ratings are kept on the official platforms rather than copied here as stale snapshots.
+| Project | What it is | Stack | Evidence |
+| --- | --- | --- | --- |
+| [**TradeLab**](https://github.com/Silence91169/TradeLab) | NSE strategy research and paper-trading platform: backtests after costs, walk-forward validation, luck checks against random baselines | FastAPI, React, pandas | 1,380 tests, CI |
+| [**Order Book Imbalance Study**](https://github.com/Silence91169/order-book-imbalance-study) | Collects and replays Binance futures order books to test whether imbalance signals survive trading costs | Python, WebSockets | 61 tests, CI |
+
+#### 🛠️ Full-stack & systems
+
+| Project | What it is | Stack | Evidence |
+| --- | --- | --- | --- |
+| [**MediVault**](https://github.com/Silence91169/MediVault) | Role-based medical-record management | React, Express, PostgreSQL | 56 unit/API/browser checks · group project |
+| [**Subify**](https://github.com/Silence91169/Subify) | Subscription tracker with Supabase row-level security | Next.js, TypeScript, Supabase | 14 tests, CI · [live](https://subify91169.vercel.app/) |
+| [**chat-app**](https://github.com/Silence91169/chat-app) | One-to-one real-time chat with OTP/JWT auth and room authorization | React, Express, MongoDB, Socket.IO | tests, CI |
+| [**Private Network Service**](https://github.com/Silence91169/CN_Private-Service_Project) | Four-machine lab: DNS, nginx TLS proxying, backend failover, scoped firewall rules | nginx, Bash, Node.js | CI · group project |
+
+### Tech stack
+
+**Languages:** Python · TypeScript · JavaScript · SQL · Bash<br>
+**ML & data:** PyTorch · scikit-learn · pandas · NumPy · Streamlit · Plotly<br>
+**Backend:** FastAPI · Express · Node.js · PostgreSQL · MongoDB · Supabase · Firebase<br>
+**Frontend:** React · Next.js · Vite · Tailwind CSS · GSAP<br>
+**Quality & infra:** pytest · Jest · Playwright · GitHub Actions · Docker · nginx
+
+### Right now
+
+- Contributing to open-source ML and Python tooling
+- Deepening deep-learning fundamentals: training loops, evaluation, and model serving
+- Practising DSA on LeetCode and Codeforces
+
+<sub>Group projects are labelled, and teammates' commit history is preserved in each repository.</sub>
